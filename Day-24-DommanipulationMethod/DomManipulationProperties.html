@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> content manipulation properties</h1>
+    <button id="btn"> click me </button>
+    <ul id="list">
+        <li>list-1</li>
+        <li style="display: none;">list-2</li>
+        <li>list-3</li>
+    </ul> 
+    <h2 id="head2"> hello </h2>
+    <div id="box"> 
+        <h3> already content is present</h3>
+    </div>
+    <button id="create"> create</button>
+    <script>
+        let btn = document.getElementById("btn");
+        console.log(btn);
+
+        //textcontent: it will get or sets the actual content present inside the element
+        console.log(btn.textContent);
+
+        btn.textContent = "update value";
+        console.log(btn);
+        
+        // innertext:
+        console.log(btn.innerText);
+        btn.innerText = "value updated by innerText";
+
+        let list = document.getElementById("list");
+        console.log(list);
+
+        console.log(list.textContent);
+        console.log(list.innerText);
+        
+        //innerHtml:
+        let head2 = document.getElementById("head2");
+        console.log(head2);
+        console.log(head2.innerHTML);
+        console.log(head2.outerHTML);
+        // head2.innerHTML = "world"
+
+        let box = document.getElementById("create").addEventListener("click",()=>{
+            box.innerHTML += `<p>this paragraph is created by using inner html</p>`;
+        });
+        
+        
+    </script>
+</body>
+</html>
